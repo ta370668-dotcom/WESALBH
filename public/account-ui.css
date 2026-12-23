@@ -1,0 +1,61 @@
+/* Appearance of the registration and sign-in dialogs. */
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) {
+  width: min(440px, 100%);
+  padding: 26px;
+  border: 1px solid #405b48;
+  border-radius: 26px;
+  background: radial-gradient(ellipse at top right, #304d38 0, transparent 52%), #19251d;
+  box-shadow: 0 24px 80px #0008, inset 0 1px 0 #b3efb522;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .dialog-head {
+  align-items: flex-start;
+  padding-bottom: 17px;
+  margin-bottom: 19px;
+  border-bottom: 1px solid #3b5040;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .dialog-head h2 {
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.5;
+  color: #eff9ef;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) form {
+  gap: 17px;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .field {
+  font-size: 14px;
+  font-weight: 650;
+  color: #d4e6d7;
+  gap: 9px;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .field input {
+  min-height: 52px;
+  padding: 13px 15px;
+  background: #121c15;
+  border: 1px solid #405344;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 400;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .field input:focus {
+  border-color: #91e89e;
+  box-shadow: 0 0 0 3px #91e89e20;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) .muted {
+  background: #233328;
+  border: 1px solid #374b3b;
+  color: #bbcebf;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+#overlay .dialog:has(form input[name="name"], form input[name="number"]) button[type="submit"] {
+  min-height: 50px;
+  border-radius: 14px;
+  font-weight: 750;
+}
+@media (max-width: 480px) {
+  #overlay .dialog:has(form input[name="name"], form input[name="number"]) {
+    padding: 20px;
+    border-radius: 21px;
+  }
+}
